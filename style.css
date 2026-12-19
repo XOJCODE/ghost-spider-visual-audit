@@ -161,3 +161,5 @@ footer { border-top: 1px solid var(--line); margin-top: 20px; }
   .lead { font-size: 17px; }
   .req-block { padding: 15px 13px; }
 }
+
+.dot.green { background: var(--green, #34d399); box-shadow: 0 0 12px #34d399; }
