@@ -15,6 +15,7 @@
 </div></header>
 <main>
 
+
 <!-- AFTER-REMEDIATION-BEGIN -->
 <div class="panel" style="margin:18px 0 0;border-color:rgba(110,231,183,.45);background:rgba(16,74,58,.28)">
   <strong>Remediation update (appended 2026-12-18):</strong> This page preserves the original baseline audit below unchanged and now includes fresh <a href="#after">after-remediation gameplay evidence</a>, technical change notes, revised defect/hypothesis statuses, and after video clips from final build <code>F8A629DD…</code>. Jump to <a href="#after">After remediation</a> or <a href="#after-status">revised statuses</a>.
@@ -23,7 +24,7 @@
   <div class="section-head"><div class="kicker">After remediation · appended evidence · 2026-12-18</div><h2>After-Remediation Verification — hand attachment, IK pose, rendering v2</h2>
   <p class="section-lead">Fresh actual gameplay captures from the rebuilt final ASI (<code>F8A629DDD35C466CCCC362DBC4189027C2941BA4D0C83377FA92C94E6C0ADB95</code>, 1,290,752 B) in the isolated GTA SA clone. Plugin debug HUD is on for diagnostic sessions and off for clean sessions. Baseline “before” evidence below is preserved unchanged.</p></div>
   <div class="stat-grid">
-    <div class="stat"><strong>28 + 8</strong><span>after gameplay PNGs + derived closeups/frames</span></div>
+    <div class="stat"><strong>31 + 5</strong><span>after gameplay PNGs + derived closeups/frames</span></div>
     <div class="stat"><strong>4</strong><span>after video clips · 10.65 s total</span></div>
     <div class="stat"><strong>18/18</strong><span>host test groups (203,669 checks) PASS</span></div>
     <div class="stat"><strong>8/8</strong><span>installer tests PASS</span></div>
@@ -255,7 +256,7 @@ chain = AddIKChain("webhand", CUSTOM=3, ped,
       <li>After clips cut with ffmpeg <code>-ss/-t</code> by marker/log timestamps; release derived frames are exact extractions from <code>video-main.mp4</code>; closeups are unmodified crops (scaled with high-quality bicubic, no retouching/overlays).</li>
     </ul></div>
     <div class="panel"><div class="panel-title">Evidence integrity</div><ul class="clean">
-      <li>28 after PNGs + 8 after derived PNGs + 4 after MP4 clips added alongside untouched baseline media (<code>images/raw/*</code>, <code>images/closeups/*</code>, <code>videos/clip-*</code>). Git history preserves baseline commits (<code>7644b1a</code>, <code>c7bf4a1</code>).</li>
+      <li>31 after root PNGs (28 curated captures + 3 extracted release frames) + 5 after derived PNGs + 4 after MP4 clips added alongside untouched baseline media (<code>images/raw/*</code>, <code>images/closeups/*</code>, <code>videos/clip-*</code>). Git history preserves baseline commits (<code>7644b1a</code>, <code>c7bf4a1</code>).</li>
       <li>Raw after sessions with full summary JSON/logs/driver markers: <code>logs\visual-evidence-after-20261218\raw\ main-20261218-192938, focused-20261218-193854, clean-20261218-194101, launch-20261218-194256</code>. Complete raw PNGs/videos/logs stay local in dev workspace; this page shows curated after evidence plus all preserved baseline raw captures below.</li>
       <li>Representative after logs: <code>webvisual textures init shoot=1 swing=1 zip=1 splat=1 cuff=1 mipmaps=1</code>; <code>web hand select=R next=L reason=shot ... len=8.62</code>; <code>webvisual shoot model fired len=8.62 duration=0.24 hand=R</code>; <code>web hand select=L next=R reason=shot ... len=8.34</code>; <code>web hand select=R next=L reason=zip ... target=(2250.09,-1263.71,25.10)</code>; <code>webvisual release retract len=27.18 hand=L</code>; <code>webvisual expire retract len=7.34 hand=L</code>; <code>web ik chain acquired side=L handBone=34</code>; <code>web ik chain removed</code>.</li>
     </ul></div>
