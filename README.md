@@ -20,7 +20,7 @@ Actual gameplay visual evidence for the GHOST//SPIDER GTA San Andreas web-swingi
 |---|---:|---:|---|
 | main | 48 s | 14 | standby, aim preview, zip→launch, high-momentum swing arc, release residual, failed reconnect shot, 41.66 m reattach swing |
 | details | 42 s | 11 | left/right hand shoot requirement attempts, pending web, failed legacy `mouse_event` probes |
-| launch | 34 s | 6 + 3 extracted video frames | adaptive L2+R2 zip + Space point launch (log `point launch -> speed 43.70`); genuine `state=Zipping speed=38.0` frame extracted from raw video |
+| launch | 34 s | 5 + 3 extracted video frames | adaptive L2+R2 zip + Space point launch (log `point launch -> speed 43.70`); genuine `state=Zipping speed=38.0` frame extracted from raw video |
 | angles | 42 s | 16 | camera input probes + attached-web angle sweep via Win32 `SendInput` relative mouse |
 
 Captured from the running isolated GTA SA v1.0 US Hoodlum+LAA clone at 800×600 using keyboard debug mapping (no physical DualShock 4 hardware connected), FFmpeg 9.1 `gdigrab` desktop capture at 12 fps, GDI full-frame screenshots, and log-driven capture orchestration. Raw full-session videos, originals, driver logs and markers are preserved locally in the development workspace.
