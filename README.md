@@ -14,7 +14,7 @@ This repository preserves the original baseline audit (build `6843B9D0A70A671014
 
 ## After-remediation evidence (appended, final build F8A629DD…)
 
-- **28 after gameplay PNGs + 8 after derived PNGs** added under `images/after/` and `images/after/derived/` (unretouched high-quality zooms and exact frames extracted from raw after video).
+- **31 after gameplay PNGs (28 curated captures + 3 extracted release frames) + 5 after derived PNGs** added under `images/after/` and `images/after/derived/` (unretouched high-quality zooms and exact frames extracted from raw after video).
 - **4 after gameplay clips / 10.65 s** added under `videos/after/`: focused R-hand shoot/attach, focused L-hand shoot/attach/expiry retract, main zip→swing→release retract, clean plugin-HUD-off swing→release retract.
 - **Sessions captured on the final build in isolated clone:**
   - `main-20261218-192938` — HUD-on diagnostic, 48 s raw video + 14 PNGs (aim/zip→swing→release→reattach).
